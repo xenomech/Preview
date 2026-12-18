@@ -29,8 +29,8 @@ const themes = [
       colorOne: "#7303c0",
       colorTwo: "#ec38bc",
       fontColor: "#FFFFFF",
-      hOneFont: "'bold 36px Menlo'",
-      hTwoFont: "'28px Menlo'",
+      hOneFont: 'bold 36px Menlo',
+      hTwoFont: '28px Menlo',
       hThreeFont: '22px Menlo',
     }
   }, {
@@ -39,8 +39,8 @@ const themes = [
       colorOne: "#2B2B2B",
       colorTwo: "#0E0E0E",
       fontColor: "#FFFFFF",
-      hOneFont: "'bold 36px Menlo'",
-      hTwoFont: "'28px Menlo'",
+      hOneFont: 'bold 36px Menlo',
+      hTwoFont: '28px Menlo',
       hThreeFont: '22px Menlo',
     }
   }, {
@@ -49,8 +49,8 @@ const themes = [
       colorOne: "#fc4a1a",
       colorTwo: "#f7b733",
       fontColor: "#FFFFFF",
-      hOneFont: "'bold 36px Menlo'",
-      hTwoFont: "'28px Menlo'",
+      hOneFont: 'bold 36px Menlo',
+      hTwoFont: '28px Menlo',
       hThreeFont: '22px Menlo',
     }
   }]
